@@ -1,0 +1,7 @@
+backend
+README.md
+wrangler.jsonc
+CNAME
+.assetsignore
+.git
+node_modules
