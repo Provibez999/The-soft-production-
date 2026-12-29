@@ -1,0 +1,5 @@
+/public/*
+  Cache-Control: public, max-age=604800
+
+/*.html
+  Cache-Control: public, max-age=300
