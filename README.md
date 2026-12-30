@@ -16,4 +16,5 @@ Everything lives in `public/` (videos, previews, posters, photos, logo).
 WhatsApp 09047428114 · Instagram @deemrsoft · TikTok (links are in each page's footer and the "Let's Work Together" popup).
 
 ## Publishing
-GitHub: Settings → Pages → Deploy from a branch → `main` / root.
+Hosted on Cloudflare (Workers static assets, project `the-soft-production`) and connected to GitHub: every push to `main` publishes automatically. Config: `wrangler.jsonc`, `.assetsignore`, `_headers`.
+Live address: https://softinternationalstudios.com.ng (also www). Backup address: https://the-soft-production.apexinitiative001.workers.dev
